@@ -1,0 +1,15 @@
+GET http://127.0.0.1:8000/health
+Accept: application/json
+
+###
+
+POST http://127.0.0.1:8000/generate
+Accept: application/json
+Content-Type: application/json
+
+{
+  "prompt": "안녕하세요. 한 문장으로 답해주세요.",
+  "system": "당신은 한국어로 답하는 도우미입니다.",
+  "temperature": 0.3
+}
+###
